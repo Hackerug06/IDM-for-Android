@@ -1,0 +1,6 @@
+{
+  "name": "VoltDM",
+  "description": "High-speed multi-threaded download manager with segmented acceleration, queues, browser sniffer, and an always-on floating capture window.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
